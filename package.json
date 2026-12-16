@@ -29,7 +29,7 @@
     "@tanstack/react-virtual": "^3.13.13",
     "@uploadthing/react": "^7.3.3",
     "ai": "^5.0.35",
-    "better-auth": "^1.3.8",
+    "better-auth": "^1.7.7",
     "browser-use-sdk": "^2.0.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
