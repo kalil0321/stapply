@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
-const CSV_URL = "https://map.stapply.ai/ai.csv";
 const CACHE_TTL_MS = 10 * 60 * 1000;
 
 let cachedJobs: {

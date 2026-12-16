@@ -8,7 +8,6 @@ import {
     BriefcaseIcon,
     RefreshCwIcon,
     AlertCircleIcon,
-    ExternalLinkIcon,
     BookmarkIcon,
     BookmarkCheckIcon,
 } from "lucide-react";
@@ -271,21 +270,6 @@ export default function JobsPage() {
                     >
                         <RefreshCwIcon className={`size-4 ${isRefreshing ? 'animate-spin' : ''}`} />
                         {isRefreshing ? 'Refreshing...' : 'Refresh'}
-                    </Button>
-                    <Button
-                        variant="outline"
-                        size="sm"
-                        asChild
-                    >
-                        <a
-                            href="https://map.stapply.ai"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="flex items-center gap-2"
-                        >
-                            <ExternalLinkIcon className="size-4" />
-                            View Map
-                        </a>
                     </Button>
                 </div>
             </div>

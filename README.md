@@ -33,7 +33,7 @@ Set `DATABASE_URL` in `.env` (see `env.example`).
 
 ## Job data
 
-Get access to a dataset of thousands of jobs at https://map.stapply.ai/ai.csv or https://github/kalil0321/ats-scrapers.
+Explore the [jobs dataset](https://data.stapply.ai) or the [scrapers](https://github.com/kalil0321/ats-scrapers).
 
 ## Why Stapply?
 ---
